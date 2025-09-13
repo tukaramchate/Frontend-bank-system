@@ -1,4 +1,4 @@
-package com.bank.forntend.models;
+package com.bank.frontend.models;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

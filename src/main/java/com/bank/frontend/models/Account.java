@@ -1,4 +1,4 @@
-package com.bank.forntend.models;
+package com.bank.frontend.models;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -64,13 +64,25 @@ public class Account {
     public String getIfscCode() { return ifscCode; }
     public void setIfscCode(String ifscCode) { this.ifscCode = ifscCode; }
 
-    // Helper methods
+    // Fixed method for Java 11 compatibility
     private void setMinimumBalanceByType(String accountType) {
+        if (accountType == null) {
+            minimumBalance = new java.math.BigDecimal("0");
+            return;
+        }
         switch (accountType) {
-            case "SAVINGS" -> this.minimumBalance = new BigDecimal("1000");
-            case "CURRENT" -> this.minimumBalance = new BigDecimal("5000");
-            case "FIXED_DEPOSIT" -> this.minimumBalance = new BigDecimal("10000");
-            default -> this.minimumBalance = new BigDecimal("0");
+            case "SAVINGS":
+                minimumBalance = new java.math.BigDecimal("1000");
+                break;
+            case "CURRENT":
+                minimumBalance = new java.math.BigDecimal("5000");
+                break;
+            case "FIXED_DEPOSIT":
+                minimumBalance = new java.math.BigDecimal("10000");
+                break;
+            default:
+                minimumBalance = new java.math.BigDecimal("0");
+                break;
         }
     }
 
@@ -78,8 +90,33 @@ public class Account {
         return "ACTIVE".equals(status);
     }
 
+    public boolean hasSufficientBalance(BigDecimal amount) {
+        return balance.subtract(amount).compareTo(minimumBalance) >= 0;
+    }
+
+    public void deposit(BigDecimal amount) {
+        if (amount.compareTo(BigDecimal.ZERO) > 0) {
+            this.balance = this.balance.add(amount);
+            this.lastTransactionDate = LocalDateTime.now();
+        }
+    }
+
+    public boolean withdraw(BigDecimal amount) {
+        if (amount.compareTo(BigDecimal.ZERO) > 0 && hasSufficientBalance(amount)) {
+            this.balance = this.balance.subtract(amount);
+            this.lastTransactionDate = LocalDateTime.now();
+            return true;
+        }
+        return false;
+    }
+
     @Override
     public String toString() {
-        return "Account{accountNumber='" + accountNumber + "', type='" + accountType + "', balance=" + balance + "}";
+        return "Account{" +
+                "accountNumber='" + accountNumber + '\'' +
+                ", type='" + accountType + '\'' +
+                ", balance=" + balance +
+                ", status='" + status + '\'' +
+                '}';
     }
 }

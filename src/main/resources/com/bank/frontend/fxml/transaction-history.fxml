@@ -1,14 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="$CONTROLLER_NAME$"
-            prefHeight="400.0" prefWidth="600.0" >
-
-</AnchorPane>
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bank.frontend.controllers.TransactionController">
+    <children>
+        <Label styleClass="page-title" text="Transaction History">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <Separator />
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <children>
+                <Label text="Account Number:" />
+                <TextField fx:id="accountSearchField" prefWidth="150.0" promptText="Enter Account Number" />
+                <Label text="From Date:" />
+                <DatePicker fx:id="fromDatePicker" prefWidth="130.0" />
+                <Label text="To Date:" />
+                <DatePicker fx:id="toDatePicker" prefWidth="130.0" />
+                <Button fx:id="filterButton" mnemonicParsing="false" onAction="#handleFilter" styleClass="primary-button" text="Filter" />
+                <Button fx:id="exportButton" mnemonicParsing="false" onAction="#handleExport" text="Export PDF" />
+            </children>
+            <padding>
+                <Insets bottom="10.0" top="10.0" />
+            </padding>
+        </HBox>
+        <TableView fx:id="transactionsTable" prefHeight="450.0">
+            <columns>
+                <TableColumn fx:id="transactionIdColumn" prefWidth="100.0" text="Transaction ID" />
+                <TableColumn fx:id="accountNumberColumn" prefWidth="120.0" text="Account No." />
+                <TableColumn fx:id="typeColumn" prefWidth="100.0" text="Type" />
+                <TableColumn fx:id="amountColumn" prefWidth="100.0" text="Amount" />
+                <TableColumn fx:id="balanceAfterColumn" prefWidth="120.0" text="Balance After" />
+                <TableColumn fx:id="dateColumn" prefWidth="150.0" text="Date & Time" />
+                <TableColumn fx:id="descriptionColumn" prefWidth="200.0" text="Description" />
+                <TableColumn fx:id="statusColumn" prefWidth="80.0" text="Status" />
+            </columns>
+        </TableView>
+        <HBox alignment="CENTER_LEFT" spacing="20.0">
+            <children>
+                <Label fx:id="totalTransactionsLabel" text="Total Transactions: 0" />
+                <Region HBox.hgrow="ALWAYS" />
+                <Label fx:id="summaryLabel" text="Total Amount: ₹0.00" />
+            </children>
+            <padding>
+                <Insets top="10.0" />
+            </padding>
+        </HBox>
+    </children>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+</VBox>

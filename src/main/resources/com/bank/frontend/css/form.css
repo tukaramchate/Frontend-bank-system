@@ -1,0 +1,120 @@
+/* Form Specific Styles */
+
+.form-container {
+    -fx-background-color: var(--surface-color);
+    -fx-padding: var(--spacing-lg);
+    -fx-spacing: var(--spacing-md);
+    -fx-background-radius: var(--border-radius);
+    -fx-border-radius: var(--border-radius);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 3, 0, 0, 2);
+}
+
+/* Form Grid Layout */
+.form-grid {
+    -fx-hgap: var(--spacing-md);
+    -fx-vgap: var(--spacing-md);
+    -fx-padding: var(--spacing-md);
+}
+
+/* Form Field Groups */
+.field-group {
+    -fx-spacing: var(--spacing-xs);
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: var(--text-primary);
+    -fx-font-size: 12px;
+}
+
+.required-field .field-label {
+    -fx-text-fill: var(--error-color);
+}
+
+.required-field .field-label:after {
+    content: " *";
+    -fx-text-fill: var(--error-color);
+}
+
+/* Form Input Fields */
+.form-field {
+    -fx-pref-width: 200px;
+    -fx-pref-height: 35px;
+}
+
+.form-field-large {
+    -fx-pref-width: 300px;
+}
+
+.form-field-small {
+    -fx-pref-width: 150px;
+}
+
+/* Text Area for addresses */
+.address-field {
+    -fx-pref-width: 300px;
+    -fx-pref-height: 80px;
+}
+
+/* Date Picker Styles */
+.date-picker {
+    -fx-pref-width: 200px;
+    -fx-pref-height: 35px;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: var(--accent-color);
+    -fx-background-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: white;
+}
+
+/* Form Button Groups */
+.form-button-group {
+    -fx-spacing: var(--spacing-md);
+    -fx-padding: var(--spacing-lg) 0 0 0;
+    -fx-alignment: center;
+}
+
+/* Validation Error Styles */
+.field-error {
+    -fx-border-color: var(--error-color);
+    -fx-border-width: 2px;
+}
+
+.error-message {
+    -fx-text-fill: var(--error-color);
+    -fx-font-size: 11px;
+    -fx-font-style: italic;
+}
+
+/* Success Message */
+.success-message {
+    -fx-text-fill: var(--success-color);
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Info Message */
+.info-message {
+    -fx-text-fill: var(--info-color);
+    -fx-font-size: 12px;
+}
+
+/* Fieldset Styling */
+.fieldset {
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 1px;
+    -fx-border-radius: var(--border-radius);
+    -fx-padding: var(--spacing-md);
+    -fx-spacing: var(--spacing-sm);
+}
+
+.fieldset-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: var(--primary-color);
+    -fx-padding: 0 0 var(--spacing-sm) 0;
+}

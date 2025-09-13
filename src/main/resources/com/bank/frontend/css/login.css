@@ -1,0 +1,69 @@
+:root {
+    --surface-color: #ffffff;
+    --border-radius-lg: 10px;
+    --spacing-xl: 20px;
+    --spacing-md: 10px;
+    --spacing-sm: 5px;
+    --primary-color: #3498db;
+    --primary-dark: #2980b9;
+    --accent-color: #5dade2;
+    --text-secondary: #7f8c8d;
+}
+
+/* Login Screen Specific Styles */
+
+.login-container {
+    -fx-background-color: var(--surface-color);
+    -fx-background-radius: var(--border-radius-lg);
+    -fx-border-radius: var(--border-radius-lg);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 10, 0, 0, 5);
+    -fx-padding: var(--spacing-xl);
+}
+
+.login-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: var(--primary-color);
+    -fx-alignment: center;
+}
+
+.login-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: var(--text-secondary);
+    -fx-alignment: center;
+}
+
+.login-field {
+    -fx-pref-width: 280px;
+    -fx-pref-height: 45px;
+    -fx-font-size: 14px;
+    -fx-padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.login-button {
+    -fx-pref-width: 280px;
+    -fx-pref-height: 45px;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-color: var(--primary-color);
+}
+
+.login-button:hover {
+    -fx-background-color: var(--primary-dark);
+}
+
+.remember-me-checkbox {
+    -fx-text-fill: var(--text-secondary);
+    -fx-font-size: 12px;
+}
+
+.footer-text {
+    -fx-text-fill: var(--text-secondary);
+    -fx-font-size: 11px;
+    -fx-padding: var(--spacing-md);
+}
+
+/* Login Background */
+.login-background {
+    -fx-background-color: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+}

@@ -1,0 +1,95 @@
+/* Table Specific Styles */
+
+.table-view {
+    -fx-background-color: var(--surface-color);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 1px;
+    -fx-border-radius: var(--border-radius);
+    -fx-background-radius: var(--border-radius);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 2, 0, 0, 1);
+}
+
+/* Table Header */
+.table-view .column-header {
+    -fx-background-color: var(--primary-color);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-padding: var(--spacing-sm);
+    -fx-border-color: var(--primary-dark);
+}
+
+.table-view .column-header:hover {
+    -fx-background-color: var(--primary-light);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: var(--primary-color);
+}
+
+/* Table Rows */
+.table-row-cell {
+    -fx-background-color: var(--surface-color);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: var(--spacing-xs);
+}
+
+.table-row-cell:hover {
+    -fx-background-color: var(--hover-color);
+}
+
+.table-row-cell:selected {
+    -fx-background-color: var(--accent-light);
+    -fx-text-fill: white;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: derive(var(--surface-color), -2%);
+}
+
+.table-row-cell:odd:hover {
+    -fx-background-color: var(--hover-color);
+}
+
+/* Table Cells */
+.table-cell {
+    -fx-padding: var(--spacing-sm);
+    -fx-font-size: 12px;
+    -fx-alignment: center-left;
+}
+
+/* Search and Filter Controls */
+.search-container {
+    -fx-background-color: var(--surface-color);
+    -fx-padding: var(--spacing-md);
+    -fx-spacing: var(--spacing-md);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 0 0 1px 0;
+}
+
+.search-field {
+    -fx-pref-width: 250px;
+}
+
+.filter-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: var(--text-primary);
+}
+
+/* Pagination */
+.pagination {
+    -fx-background-color: var(--surface-color);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: var(--spacing-sm);
+}
+
+.pagination .pagination-control {
+    -fx-background-color: var(--accent-color);
+    -fx-text-fill: white;
+}
+
+.pagination .pagination-control:hover {
+    -fx-background-color: var(--accent-dark);
+}

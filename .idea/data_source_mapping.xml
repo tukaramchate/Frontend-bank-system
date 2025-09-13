@@ -3,6 +3,7 @@
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/src/main/resources/sql/database-procedures.sql" value="2522be0e-401d-4249-ae1f-41feee45abcd" />
     <file url="file://$PROJECT_DIR$/src/main/resources/sql/database-schema.sql" value="2522be0e-401d-4249-ae1f-41feee45abcd" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/sql/database-setup.sql" value="2522be0e-401d-4249-ae1f-41feee45abcd" />
     <file url="file://$PROJECT_DIR$/src/main/resources/sql/database-views.sql" value="2522be0e-401d-4249-ae1f-41feee45abcd" />
     <file url="file://$PROJECT_DIR$/src/main/resources/sql/sample-data.sql" value="2522be0e-401d-4249-ae1f-41feee45abcd" />
   </component>

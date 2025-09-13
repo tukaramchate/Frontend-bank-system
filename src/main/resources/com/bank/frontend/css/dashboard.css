@@ -1,0 +1,98 @@
+/* Dashboard Specific Styles */
+
+.header-container {
+    -fx-background-color: var(--primary-color);
+    -fx-padding: var(--spacing-md) var(--spacing-lg);
+}
+
+.header-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.user-info-label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-alignment: center-right;
+}
+
+.logout-button {
+    -fx-background-color: var(--error-color);
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: var(--spacing-xs) var(--spacing-md);
+}
+
+.logout-button:hover {
+    -fx-background-color: derive(var(--error-color), -10%);
+}
+
+/* Menu Bar Styles */
+.menu-bar {
+    -fx-background-color: var(--surface-color);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 0 0 1px 0;
+}
+
+.menu {
+    -fx-font-weight: bold;
+    -fx-text-fill: var(--text-primary);
+}
+
+.menu:hover {
+    -fx-background-color: var(--hover-color);
+}
+
+.menu-item {
+    -fx-padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.menu-item:hover {
+    -fx-background-color: var(--accent-light);
+    -fx-text-fill: white;
+}
+
+/* Tab Pane Styles */
+.main-tab-pane {
+    -fx-background-color: var(--background-color);
+}
+
+.main-tab-pane .tab-header-area {
+    -fx-padding: 0;
+}
+
+.main-tab-pane .tab {
+    -fx-background-color: var(--surface-color);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 1px 1px 0 1px;
+    -fx-padding: var(--spacing-sm) var(--spacing-lg);
+}
+
+.main-tab-pane .tab:selected {
+    -fx-background-color: var(--accent-color);
+    -fx-text-fill: white;
+}
+
+.main-tab-pane .tab-label {
+    -fx-font-weight: bold;
+}
+
+/* Status Bar */
+.status-bar {
+    -fx-background-color: var(--surface-color);
+    -fx-border-color: var(--border-color);
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: var(--spacing-sm) var(--spacing-lg);
+}
+
+.status-label {
+    -fx-text-fill: var(--text-secondary);
+    -fx-font-size: 12px;
+}
+
+.datetime-label {
+    -fx-text-fill: var(--text-secondary);
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}

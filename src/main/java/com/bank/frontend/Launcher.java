@@ -1,4 +1,4 @@
-package com.bank.forntend;
+package com.bank.frontend;
 
 import javafx.application.Application;
 

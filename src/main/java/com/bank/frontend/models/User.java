@@ -1,4 +1,4 @@
-package com.bank.forntend.models;
+package com.bank.frontend.models;
 
 import java.time.LocalDateTime;
 
